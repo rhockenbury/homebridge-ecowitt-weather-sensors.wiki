@@ -1,0 +1,1 @@
+Please [open an issue](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new/choose) to report any issues with this documentation.
