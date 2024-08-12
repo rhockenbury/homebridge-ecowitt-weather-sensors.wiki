@@ -1,4 +1,6 @@
 
+> :warning: **This catalog is a work in progress and may not reflect all Ecowitt devices.**
+
 | Name | Description | Plugin Support | Retired Product | Product Link | Notes |
 | -------- | ------- | ------- | ------ | ------ | ------ |
 | WH24 | 7-in-1 weather station, Sensor for wind speed & direction, solar radiation & light, temperature, humidity, rainfall | No | Yes | | 
