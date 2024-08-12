@@ -1,3 +1,5 @@
+The full list of all [Ecowitt sensors](https://shop.ecowitt.com/collections/wifi-sensor) and [Ecowitt consoles](https://shop.ecowitt.com/collections/console) can be found on the [Ecowitt online store](https://shop.ecowitt.com/).
+
 
 > :warning: **This catalog is a work in progress and may not reflect all Ecowitt devices.**
 
