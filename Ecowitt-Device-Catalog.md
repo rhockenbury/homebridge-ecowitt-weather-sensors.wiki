@@ -1,0 +1,30 @@
+
+| Name | Description | Plugin Support | Retired Product | Product Link | Notes |
+| -------- | ------- | ------- | ------ | ------ | ------ |
+| WH24 | 7-in-1 weather station, Sensor for wind speed & direction, solar radiation & light, temperature, humidity, rainfall | No | Yes | | 
+  | Legacy weather station sometimes called "the boat" |
+| WH25 | Indoor 3-in-1 sensor temperature, humidity, pressure | Yes | ?? |    |   |
+| WH26 | 2-in-1 sensor temperature, humidity | No | Yes |    | Will override outdoor temperature and humidity reported from weather station |
+| WH31 | 2-in-1 sensor temperature, humidity (multi-channel) | Yes | No | https://shop.ecowitt.com/products/wh31 | |
+| WH32 | 2-in-1 sensor temperature, humidity (single-channel) | No | No | https://shop.ecowitt.com/products/wh32-outdoor | Replacement to the WH26. Will override outdoor temperature and humidity reported from weather station |
+
+
+WH34 - External temperature sensor
+WH35 - Leaf wetness sensor
+WH40 - Rainfall sensor
+WH41 - Outdoor air quality sensor
+WH45 - Air quality sensor
+WH51 - Soil moisture sensor
+WH55 - Water leak detection sensor
+WH57 - Lightning detection sensor
+WH65 - 7-in-1 weather station for wind speed & direction, solar radiation & light, temperature, humidity and rainfall
+WH68 - 4-in-1 weather station - Solar-powered sensor for wind speed & direction, solar radiation & light
+WH80 - 6-in-1 weather station - Ultrasonic sensor for wind speed & direction, solar radiation & light, temperature & humidity
+WH90 - 7-in-1 weather station - Ultrasonic sensor for wind speed & direction, solar radiation & light, temperature, humidity and haptic rainfall Sensor
+
+
+WFC01 - irrigation valve
+
+WN34L - w/ probe
+
+
