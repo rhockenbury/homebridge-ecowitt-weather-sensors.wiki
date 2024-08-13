@@ -6,9 +6,10 @@ FEATURES
 - introduce validateMac to check if report published from accepted MAC -> FEATURE
 - could add https://developers.homebridge.io/HAP-NodeJS/classes/Service.html#AccessoryRuntimeInformation for uptime of device -> FEATURE
 - adapt more of example plugin for basic top level config files, ES2022 -> FEATURE
-
-
-
 - data report process -> seperate issue, and wiki page -> started
+- implement lightningSensor for WH57
 
-// ecowitt protocol definitions in JS - https://github.com/bmdevx/ecowitt-gateway/blob/main/src/Structs.js
+
+Notes 
+
+- ecowitt protocol definitions in JS - https://github.com/bmdevx/ecowitt-gateway/blob/main/src/Structs.js
