@@ -10,3 +10,5 @@ FEATURES
 
 
 - data report process -> seperate issue, and wiki page -> started
+
+// ecowitt protocol definitions in JS - https://github.com/bmdevx/ecowitt-gateway/blob/main/src/Structs.js
