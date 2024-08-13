@@ -13,3 +13,4 @@ FEATURES
 Notes 
 
 - ecowitt protocol definitions in JS - https://github.com/bmdevx/ecowitt-gateway/blob/main/src/Structs.js
+- Sensor Notes - https://www.wxforum.net/index.php?topic=40730.msg471288#msg471288
