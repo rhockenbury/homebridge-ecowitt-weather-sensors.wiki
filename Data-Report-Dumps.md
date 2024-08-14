@@ -99,3 +99,5 @@ hubitat mapping -   Map sensorId = ["WH69": "PWS Sensor",
                   "WH34": "Water/Soil Temperature Sensor",
                   "WFST": "WeatherFlow Station"];
 
+
+wh24batt - https://raw.githubusercontent.com/gjr80/weewx-gw1000/master/bin/user/gw1000.py
