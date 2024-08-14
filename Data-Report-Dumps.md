@@ -107,4 +107,20 @@ wh26 -     [stationtype] => GW1000A_V1.6.3
     "temp3f":"74.3","humidity3":"45","soilmoisture5":"40","soilmoisture6":"51","pm25_ch1":"14.0","pm25_avg_24h_ch1":"14.0",
     "wh65batt":"0","wh25batt":"0","batt1":"0","batt2":"0","batt3":"0","Siolbatt5":"1.7","Siolbatt6":"1.7","pm25batt1":"4","freq":"433M",
     "model":"HP2550_Pro_V1.5.6"
+
+
+
+just gateway, no sensors 
+ {
+  "PASSKEY": "XXXX",
+  "stationtype": "GW1000B_V1.7.4",
+  "runtime": "20231",
+  "dateutc": "2022-07-13 21:54:43",
+  "tempinf": "75.92",
+  "humidityin": "53",
+  "baromrelin": "29.341",
+  "baromabsin": "29.341",
+  "freq": "915M",
+  "model": "GW1000B_Pro"
+}
 ````
