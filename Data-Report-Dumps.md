@@ -103,3 +103,7 @@ hubitat mapping -   Map sensorId = ["WH69": "PWS Sensor",
 wh24batt - https://raw.githubusercontent.com/gjr80/weewx-gw1000/master/bin/user/gw1000.py
 
 more battery discussion - https://www.wxforum.net/index.php?topic=40837.50
+
+field mapping - https://github.com/gjr80/weewx-gw1000/wiki/Field-map
+
+
