@@ -11,7 +11,7 @@ The full list of all [Ecowitt sensors](https://shop.ecowitt.com/collections/wifi
 | WH26 | 2-in-1 sensor temperature, humidity | No | Yes |    | Will override outdoor temperature and humidity reported from weather station |
 | WH31 | 2-in-1 sensor temperature, humidity (multi-channel) | Yes | No | https://shop.ecowitt.com/products/wh31 | |
 | WH32 | 2-in-1 sensor temperature, humidity (single-channel) | No | No | https://shop.ecowitt.com/products/wh32-outdoor | Replacement to the WH26. Will override outdoor temperature and humidity reported from weather station |
-
+| WH65 |   | | Osprey design comes in bi-wing and tri-wing design | 
 
 WH34 - External temperature sensor
 WH35 - Leaf wetness sensor
