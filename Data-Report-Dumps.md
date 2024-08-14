@@ -86,3 +86,16 @@ battery discussion - https://www.wxforum.net/index.php?topic=43549.0
 
 fields - https://github.com/padus/ecowitt/blob/main/ecowitt_gateway.groovy
 
+hubitat mapping -   Map sensorId = ["WH69": "PWS Sensor",
+                  "WH25": "Indoor Ambient Sensor",
+                  "WH26": "Outdoor Ambient Sensor",
+                  "WH31": "Ambient Sensor",
+                  "WH40": "Rain Gauge Sensor",
+                  "WH41": "Air Quality Sensor",
+                  "WH51": "Soil Moisture Sensor",
+                  "WH55": "Water Leak Sensor",
+                  "WH57": "Lightning Detection Sensor",
+                  "WH80": "Wind Solar Sensor",
+                  "WH34": "Water/Soil Temperature Sensor",
+                  "WFST": "WeatherFlow Station"];
+
