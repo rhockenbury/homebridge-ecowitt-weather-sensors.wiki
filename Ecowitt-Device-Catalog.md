@@ -7,8 +7,8 @@ The full list of all [Ecowitt sensors](https://shop.ecowitt.com/collections/wifi
 | -------- | ------- | ------- | ------ | ------ | ------ |
 | WH24 | 7-in-1 weather station, Sensor for wind speed & direction, solar radiation & light, temperature, humidity, rainfall | No | Yes | | 
   | Legacy weather station sometimes called "the boat" |
-| WH25 | Indoor 3-in-1 sensor temperature, humidity, pressure | Yes | ?? |    |   |
-| WH26 | 2-in-1 sensor temperature, humidity | No | Yes |    | Will override outdoor temperature and humidity reported from weather station |
+| WH25 | Indoor 3-in-1 sensor temperature, humidity, pressure | Yes | ?? |    | the predecessor of the WH32B? |
+| WH26 | 2-in-1 sensor temperature, humidity | No | Yes |    | Will override outdoor temperature and humidity reported from weather station, he pre-decessor of the WH32 is the WH26? |
 | WH31 | 2-in-1 sensor temperature, humidity (multi-channel) | Yes | No | https://shop.ecowitt.com/products/wh31 | |
 | WH32 | 2-in-1 sensor temperature, humidity (single-channel) | No | No | https://shop.ecowitt.com/products/wh32-outdoor | Replacement to the WH26. Will override outdoor temperature and humidity reported from weather station |
 | WH65 |   | | Osprey design comes in bi-wing and tri-wing design | 
