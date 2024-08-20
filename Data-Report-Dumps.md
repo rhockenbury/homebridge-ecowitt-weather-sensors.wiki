@@ -184,3 +184,12 @@ more battery discussion - https://www.wxforum.net/index.php?topic=40837.50
 field mapping - https://github.com/gjr80/weewx-gw1000/wiki/Field-map
 
 
+battery notes - The rules for BATTERY_WARNING are predefined and not adjustable. A warning will be triggered if:
+key = [wh65batt, lowbatt, wh26batt, wh25batt] and value = 1
+key = batt and length(key) = 5 and value = 1
+key = [wh57batt, pm25batt, leakbatt, co2_batt] and value < 2
+key = [soilbatt, wh40batt * , wh68batt, tf_batt] and value ⇐ 1.2        * with current hardware revision of WH40 there's no wh40batt at all
+key = wh80batt and value < 2.3
+
+https://wiki.loxberry.de/plugins/foshkplugin/foshkplugin_generic_version
+
