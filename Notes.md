@@ -1,11 +1,9 @@
 
 FEATURES
 
-- time between weather data reports -> check and alert -> FEATURE
 - could add https://developers.homebridge.io/HAP-NodeJS/classes/Service.html#AccessoryRuntimeInformation for uptime of device -> FEATURE
 - adapt more of example plugin for basic top level config files, ES2022 -> FEATURE
 - data report process -> seperate issue, and wiki page -> started
-- implement lightningSensor for WH57
 
 
 Notes 
