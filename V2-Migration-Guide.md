@@ -8,14 +8,18 @@ Version v2 of this plugin requires a different plugin config structure than prio
 
 If you are currently using any of these mentioned versions, you should first migrate to the equivalent version of this plugin. Then once your transition to this plugin, you can proceed with the migration to v2. If you are already running v1 of this plugin, you can proceed directly to the migration to v2. 
 
-Step 1: [Migrate to v1 of this Plugin](#migrate-to-v1-of-this-plugin)
+Step 1: [Migrate from another v1 Ecowitt Plugin to v2 of this Plugin](#migrate-to-v1-of-this-plugin)
 
 Step 2: [Migrate from v1 of this Plugin to v2 of this Plugin](#migrate-from-v1-of-this-plugin-to-v2-of-this-plugin)
 
 > :warning: **Migration is only really necessary to preserve your plugin config.  If you have a simple plugin config, or want to "start fresh" you can jump directly to v2 of this plugin and configure the plugin from scratch.  The [Getting Started Guide](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors?tab=readme-ov-file#getting-started) will help walk you through the set up.**
 
 
-## Migrate to v1 of this Plugin
+## Migrate from another v1 Ecowitt Plugin to v2 of this Plugin
+
+[![V2 Config Migration](https://img.youtube.com/vi/toLbGXTidXI/0.jpg)](https://www.youtube.com/watch?v=toLbGXTidXI)
+
+
 
 
 ## Migrate from v1 of this Plugin to v2 of this Plugin
