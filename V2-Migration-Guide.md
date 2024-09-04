@@ -6,7 +6,7 @@ Version v2 of this plugin requires a different plugin config structure than prio
 - v1.2, v1.3 from [ochong](https://github.com/ochong)
 - v1.4 from [pavelserbajlo](https://github.com/pavelserbajlo)
 
-If you are currently using any of these mentioned versions, you can switch to the equivalent version of this plugin and get the exact same functionality. Then once your transition to this plugin, you can proceed with the migration to v2. 
+If you are currently using any of these mentioned versions, you should first migrate to the equivalent version of this plugin. Then once your transition to this plugin, you can proceed with the migration to v2. If you are already running v1 of this plugin, you can proceed directly to the migration to v2. 
 
 Step 1: [Migrate to v1 of this Plugin](#migrate-to-v1-of-this-plugin)
 
