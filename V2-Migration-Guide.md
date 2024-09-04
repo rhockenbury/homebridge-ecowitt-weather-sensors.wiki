@@ -10,7 +10,7 @@ If you are currently using any of these mentioned versions, you should follow [C
 
 Case 1: [Migrate from v1 of *another* Ecowitt Plugin to v2 of this Plugin](#migrate-from-v1-of-another-ecowitt-plugin-to-v2-of-this-plugin)
 
-Case 2: [Migrate from v1 of *this* Plugin to v2 of this Plugin](#migrate-from-v1-of-this-plugin-to-v2-of-this-plugin)
+Case 2: [Migrate from v1 of *this* Ecowitt Plugin to v2 of this Plugin](#migrate-from-v1-of-this-ecowitt-plugin-to-v2-of-this-plugin)
 
 > :warning: **Migration is only really necessary to preserve your plugin config.  If you have a simple plugin config, or want to "start fresh" you can jump directly to v2 of this plugin and configure the plugin from scratch.  The [Getting Started Guide](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors?tab=readme-ov-file#getting-started) will help walk you through the set up.**
 
@@ -22,7 +22,7 @@ Case 2: [Migrate from v1 of *this* Plugin to v2 of this Plugin](#migrate-from-v1
 
 
 
-## Migrate from v1 of *this* Plugin to v2 of this Plugin
+## Migrate from v1 of *this* Ecowitt Plugin to v2 of this Plugin
 
 [![V2 Config Migration - Case 2](https://img.youtube.com/vi/toLbGXTidXI/0.jpg)](https://www.youtube.com/watch?v=toLbGXTidXI)
 
