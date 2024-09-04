@@ -6,20 +6,24 @@ Version v2 of this plugin requires a different plugin config structure than prio
 - `v1.2`, `v1.3` from [ochong](https://github.com/ochong)
 - `v1.4` from [pavelserbajlo](https://github.com/pavelserbajlo)
 
-If you are currently using any of these mentioned versions, you should first migrate to the equivalent version of this plugin. Then once your transition to this plugin, you can proceed with the migration to v2. If you are already running v1 of this plugin, you can proceed directly to the migration to v2. 
+If you are currently using any of these mentioned versions, you should follow [Case 1](#migrate-from-v1-of-another-ecowitt-plugin-to-v2-of-this-plugin) to migrate to v2.  If you are already running v1 of this plugin, you should follow [Case 2](#migrate-from-v1-of-this-plugin-to-v2-of-this-plugin) to migrate to v2.
 
-Step 1: [Migrate from another v1 Ecowitt Plugin to v2 of this Plugin](#migrate-to-v1-of-this-plugin)
+Case 1: [Migrate from v1 of *another* Ecowitt Plugin to v2 of this Plugin](#migrate-from-v1-of-another-ecowitt-plugin-to-v2-of-this-plugin)
 
-Step 2: [Migrate from v1 of this Plugin to v2 of this Plugin](#migrate-from-v1-of-this-plugin-to-v2-of-this-plugin)
+Case 2: [Migrate from v1 of *this* Plugin to v2 of this Plugin](#migrate-from-v1-of-this-plugin-to-v2-of-this-plugin)
 
 > :warning: **Migration is only really necessary to preserve your plugin config.  If you have a simple plugin config, or want to "start fresh" you can jump directly to v2 of this plugin and configure the plugin from scratch.  The [Getting Started Guide](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors?tab=readme-ov-file#getting-started) will help walk you through the set up.**
 
 
-## Migrate from another v1 Ecowitt Plugin to v2 of this Plugin
+## Migrate from v1 of *another* Ecowitt Plugin to v2 of this Plugin
 
-[![V2 Config Migration](https://img.youtube.com/vi/toLbGXTidXI/0.jpg)](https://www.youtube.com/watch?v=toLbGXTidXI)
-
-
+[![V2 Config Migration - Case 1](https://img.youtube.com/vi/toLbGXTidXI/0.jpg)](https://www.youtube.com/watch?v=toLbGXTidXI)
 
 
-## Migrate from v1 of this Plugin to v2 of this Plugin
+
+
+## Migrate from v1 of *this* Plugin to v2 of this Plugin
+
+[![V2 Config Migration - Case 2](https://img.youtube.com/vi/toLbGXTidXI/0.jpg)](https://www.youtube.com/watch?v=toLbGXTidXI)
+
+
