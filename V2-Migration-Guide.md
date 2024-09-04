@@ -2,9 +2,9 @@ Version v2 of this plugin requires a different plugin config structure than prio
 
 <strong>If you are moving from any v1 Ecowitt plugin version to the v2+ version of this plugin, and you want to preserve your plugin config, a migration needs to be done. </strong> This includes those that are running another fork of the Homebridge Ecowitt plugin (supported by other authors) that are migrating to this Homebridge Ecowitt plugin.  For example, you might be running - 
 
-- v1.0, v1.1 from [spatialdude](https://github.com/spatialdude)
-- v1.2, v1.3 from [ochong](https://github.com/ochong)
-- v1.4 from [pavelserbajlo](https://github.com/pavelserbajlo)
+- `v1.0`, `v1.1` from [spatialdude](https://github.com/spatialdude)
+- `v1.2`, `v1.3` from [ochong](https://github.com/ochong)
+- `v1.4` from [pavelserbajlo](https://github.com/pavelserbajlo)
 
 If you are currently using any of these mentioned versions, you should first migrate to the equivalent version of this plugin. Then once your transition to this plugin, you can proceed with the migration to v2. If you are already running v1 of this plugin, you can proceed directly to the migration to v2. 
 
