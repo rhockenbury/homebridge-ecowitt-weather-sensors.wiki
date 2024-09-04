@@ -17,13 +17,15 @@ Case 2: [Migrate from v1 of *this* Ecowitt Plugin to v2 of this Plugin](#migrate
 
 ## Migrate from v1 of *another* Ecowitt Plugin to v2 of this Plugin
 
-[![V2 Config Migration - Case 1](https://img.youtube.com/vi/toLbGXTidXI/0.jpg)](https://www.youtube.com/watch?v=toLbGXTidXI)
+[![V2 Config Migration - Case 1](https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/v2-migrate-video-1.jpeg)](https://www.youtube.com/watch?v=toLbGXTidXI)
 
-
+// IN PROGRESS
 
 
 ## Migrate from v1 of *this* Ecowitt Plugin to v2 of this Plugin
 
-[![V2 Config Migration - Case 2](https://img.youtube.com/vi/toLbGXTidXI/0.jpg)](https://www.youtube.com/watch?v=toLbGXTidXI)
+[![V2 Config Migration - Case 2](https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/v2-migrate-video-2.jpeg)](https://www.youtube.com/watch?v=toLbGXTidXI)
+
+// IN PROGRESS
 
 
