@@ -1,6 +1,6 @@
 Version v2 of this plugin requires a different plugin config structure than prior v1 versions.  The plugin config structure was changed to enable more flexibility and support additional features. To support this change in structure, the plugin config version must be migrated to a v2-compatible structure. 
 
-If you are moving from any v1 Ecowitt plugin version to the v2+ version of this plugin, and you want to preserve your plugin config, a migration needs to be done. This includes those that are running another fork of the Homebridge Ecowitt plugin (supported by other authors) that are migrating to this Homebridge Ecowitt plugin.  For example, you might be running - 
+<strong>If you are moving from any v1 Ecowitt plugin version to the v2+ version of this plugin, and you want to preserve your plugin config, a migration needs to be done. </strong> This includes those that are running another fork of the Homebridge Ecowitt plugin (supported by other authors) that are migrating to this Homebridge Ecowitt plugin.  For example, you might be running - 
 
 - v1.0, v1.1 from [spatialdude](https://github.com/spatialdude)
 - v1.2, v1.3 from [ochong](https://github.com/ochong)
@@ -9,6 +9,7 @@ If you are moving from any v1 Ecowitt plugin version to the v2+ version of this 
 If you are currently using any of these mentioned versions, you can switch to the equivalent version of this plugin and get the exact same functionality. Then once your transition to this plugin, you can proceed with the migration to v2. 
 
 Step 1: [Migrate to v1 of this Plugin](#migrate-to-v1-of-this-plugin)
+
 Step 2: [Migrate from v1 of this Plugin to v2 of this Plugin](#migrate-from-v1-of-this-plugin-to-v2-of-this-plugin)
 
 > :warning: **Migration is only really necessary to preserve your plugin config.  If you have a simple plugin config, or want to "start fresh" you can jump directly to v2 of this plugin and configure the plugin from scratch.  The [Getting Started Guide](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors?tab=readme-ov-file#getting-started) will help walk you through the set up.**
