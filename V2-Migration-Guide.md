@@ -14,6 +14,8 @@ Case 2: [Migrate from v1 of *this* Ecowitt Plugin to v2 of this Plugin](#migrate
 
 > :warning: **Migration is only really necessary to preserve your plugin config.  If you have a simple plugin config, or want to "start fresh" you can jump directly to v2 of this plugin and configure the plugin from scratch.  The [Getting Started Guide](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors?tab=readme-ov-file#getting-started) will help walk you through the set up.**
 
+> :warning: **Unfortunately, existing Ecowitt accessories cannot be preserved when moving to v2. After migrating to v2, the first received data report will trigger the creation of new Ecowitt accessories.  It's recommended to revisit any automations and scenes in Homekit associated with your Ecowitt devices to ensure they are configured properly after the migration to v2.**
+
 
 ## Migrate from v1 of *another* Ecowitt Plugin to v2 of this Plugin
 
