@@ -1,4 +1,4 @@
-The data report is the weather sensor information that is sent from the Ecowitt base station (gateway or console) to the Homebridge plugin.  It's critical to include the data report in its entirety when requesting support (bug, issue, etc). 
+The data report is the weather sensor information that is sent from the Ecowitt base station (gateway or console) to the Homebridge plugin.  It's important to include the data report in its entirety when requesting support (bug, issue, etc) so I can more quickly help diagnosis and/or reproduce the issue.
 
 The data report is logged to the Homebridge logs when Homebrige is set to Debug mode. To enable Debug mode on the Homebridge UI, navigate to "Settings" (upper right) -> "Startup Options" and then turn on the "Homebridge Debug Mode" setting.  After making this setting change, you will need to restart Homebridge.
 
