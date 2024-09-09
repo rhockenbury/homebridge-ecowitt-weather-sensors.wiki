@@ -1,4 +1,4 @@
-This wiki contains supplmental info for the [Homebridge Ecowitt Weather Sensors plugin](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors)
+This wiki contains supplemental info for the [Homebridge Ecowitt Weather Sensors plugin](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors)
 
 [Submitting Data Report](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/wiki/Submitting-Data-Report)
 
