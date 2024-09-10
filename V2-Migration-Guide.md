@@ -26,7 +26,7 @@ Case 2: [Migrate from v1 of *this* Ecowitt Plugin to v2 of this Plugin](#migrate
 
 ## Migrate from v1 of *this* Ecowitt Plugin to v2 of this Plugin
 
-[![V2 Config Migration - Case 2](https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/v2-migrate-video-2.jpeg)](https://www.youtube.com/watch?v=toLbGXTidXI)
+[![V2 Config Migration - Case 2](https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/v2-migrate-video-2.jpeg)](https://www.youtube.com/watch?v=FyPH62xLO_s)
 
 // IN PROGRESS
 
