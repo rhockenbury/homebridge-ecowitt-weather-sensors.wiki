@@ -3,7 +3,7 @@
 
 
 
-## Notes 
+## NOTES 
 
 - ecowitt protocol definitions in JS - https://github.com/bmdevx/ecowitt-gateway/blob/main/src/Structs.js
 - Ecowitt protocol notes - https://www.wxforum.net/index.php?topic=42588.msg434643#msg434643
