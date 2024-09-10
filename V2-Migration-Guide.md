@@ -37,7 +37,7 @@ On startup, the plugin will detect whether it's configured with a v1 or v2 confi
 
 Head back to the "Plugins" tab, and select "JSON config" on the new plugin `homebridge-ecowitt-weather-sensors`. Delete the existing JSON config, and paste in the JSON config that was copied from the Homebridge logs.  Make sure to include the full JSON object which includes the starting `{` and ending `}`.  A Homebridge restart will be required. 
 
-#### Step 5 - Uninstall the old Ecowitt Plugin 
+### Step 5 - Uninstall the old Ecowitt Plugin 
 
 On the "Plugins" tab, find the old Ecowitt plugin and select to "Uninstall." :warning: Unselect the checkbox that say "Remove Plugin Config?" :warning: and select "Uninstall." A Homebridge restart will be required. 
 
