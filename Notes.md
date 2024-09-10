@@ -1,12 +1,9 @@
 
-FEATURES
-
-- could add https://developers.homebridge.io/HAP-NodeJS/classes/Service.html#AccessoryRuntimeInformation for uptime of device -> FEATURE
-- adapt more of example plugin for basic top level config files, ES2022 -> FEATURE
-- data report process -> seperate issue, and wiki page -> started
+## FEATURES
 
 
-Notes 
+
+## Notes 
 
 - ecowitt protocol definitions in JS - https://github.com/bmdevx/ecowitt-gateway/blob/main/src/Structs.js
 - Ecowitt protocol notes - https://www.wxforum.net/index.php?topic=42588.msg434643#msg434643
