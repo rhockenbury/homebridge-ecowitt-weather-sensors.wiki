@@ -21,8 +21,29 @@ Case 2: [Migrate from v1 of *this* Ecowitt Plugin to v2 of this Plugin](#migrate
 
 [![V2 Config Migration - Case 1](https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/v2-migrate-video-1.jpeg)](https://www.youtube.com/watch?v=toLbGXTidXI)
 
-// IN PROGRESS
+### Step 1 - Install the new Ecowitt Plugin
 
+On the Homebridge UI "Plugins" tab, search for "Ecowitt" and find `homebridge-ecowitt-weather-sensors`.  Select to install the plugin. A Homebridge restart will be required. 
+
+### Step 2 - Disable the old Ecowitt Plugin
+
+On the "Plugins" tab, find the old Ecowitt plugin. The old plugin is likely named `@spatialdude/homebridge-ecowitt`, `@ochong/homebridge-ecowitt` or `@pserb/homebridge-ecowitt`.  Select to "Disable" the plugin.  A Homebridge restart will be required. 
+
+### Step 3 - Copy the v2 Config 
+
+On startup, the plugin will detect whether it's configured with a v1 or v2 config.  If it detects a v1 config, the plugin will generate a migrated v2 config, and output this new v2 config to the Homebridge logs.  Find the new v2 config in the Homebrige logs and copy it. 
+
+### Step 4 - Update Plugin Config 
+
+Head back to the "Plugins" tab, and select "JSON config" on the new plugin `homebridge-ecowitt-weather-sensors`. Delete the existing JSON config, and paste in the JSON config that was copied from the Homebridge logs.  Make sure to include the full JSON object which includes the starting `{` and ending `}`.  A Homebridge restart will be required. 
+
+#### Step 5 - Uninstall the old Ecowitt Plugin 
+
+On the "Plugins" tab, find the old Ecowitt plugin and select to "Uninstall." :warning: Unselect the checkbox that say "Remove Plugin Config?" :warning: and select "Uninstall." A Homebridge restart will be required. 
+
+### Step 6 - Verify Plugin 
+
+You should now be running v2 of the new plugin with a v2 config. Check the Homebridge logs to see if the plugin is logging any warnings or errors. Now is also a good time to revisit any automations and scenes in Homekit associated with your Ecowitt devices to ensure they are configured properly after the migration to v2. Please [report any issues](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new) associated with the upgrade. 
 
 ## Migrate from v1 of *this* Ecowitt Plugin to v2 of this Plugin
 
