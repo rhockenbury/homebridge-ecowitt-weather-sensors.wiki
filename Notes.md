@@ -9,6 +9,10 @@
 - Ecowitt protocol notes - https://www.wxforum.net/index.php?topic=42588.msg434643#msg434643
 - Sensor Notes - https://www.wxforum.net/index.php?topic=40730.msg471288#msg471288
 
+## DEV DOCS
+- https://github.com/apple/HomeKitADK/blob/master/HAP/HAPCharacteristicTypes.h
+- https://developer.apple.com/documentation/homekit/
+
 
 
 Battery 
