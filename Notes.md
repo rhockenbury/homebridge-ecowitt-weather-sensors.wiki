@@ -13,7 +13,9 @@
 
 Battery 
 
+Battery state reference - https://github.com/gjr80/weewx-gw1000/wiki/Sensor-battery-states
 
+https://www.wxforum.net/index.php?topic=40837.msg429145#msg429145
 
 Battery status variables in the approximate 1.5v range
 wh40batt   L=1.3   H=1.6
