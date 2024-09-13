@@ -45,6 +45,8 @@ Once in debug mode, the Ecowitt plugin will log the data report every time a dat
 
 To find the data report, search through your Homebridge logs, then copy the full JSON object (including the `{` and `}`) and add it to the Github issue.  If you don't see the data report in the Homebridge logs, double check that you've enabled Debug mode and that Homebridge was restarted. 
 
+> :information\_source: Feel free to remove, sanitize, or leave the PASSKEY field.  The PASSKEY field is a hash of the Ecowitt gateway's MAC address which means that the MAC address is difficult to recover from the PASSKEY itself due to the properties of hashing.  Additionally, MAC addresses are not typically regarded as sensitive/private, especially for a non-roaming device that reside within a home network (behind a firewall and router).  
+
 <img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/homebridge-data-report.png" alt="Data Report in Homebridge Logs" width="1000"/>
 
 *Data Report in Homebridge Logs*
