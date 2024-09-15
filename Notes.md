@@ -15,6 +15,15 @@
 
 
 
+https://ecowitt-subgqs9hhsx.gorgias.help/en-US/sensor-management-on-the-ecowitt-ecosystem-564826
+WH41/Wh43 share same sensor type 
+
+WN36 (pool therm) shares same sensor type as WN30 / WN31 
+
+WS65 / WS67 / WS69 share same sensor type
+
+
+
 Battery 
 
 Battery state reference - https://github.com/gjr80/weewx-gw1000/wiki/Sensor-battery-states
