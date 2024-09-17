@@ -43,6 +43,8 @@ ws1900batt   L=__   H=3.05
 
 battery discussion - https://www.wxforum.net/index.php?topic=43549.0
 
+https://www.wxforum.net/index.php?topic=40413.0
+
 /tf_batt([1-8]) -> leak detector batt, WH55? - 
 
 fields - https://github.com/padus/ecowitt/blob/main/ecowitt_gateway.groovy
