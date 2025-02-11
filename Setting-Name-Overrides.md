@@ -1,3 +1,5 @@
+> :information\_source: If you need additional help with setting name overrides, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
+
 Each name override requires setting a service identifier to specify **which data** on **which device** should have a custom name. The tricky part is getting the format of the service identifier set correctly. 
 
 The service identifier is specified in the form `YYYY(CHZ):<data-property>`.
@@ -33,5 +35,15 @@ Some more examples of setting name overrides.
 | BASE:indoorTemperature | Downstairs Temp | 
 | WH25:battery | Utility Room Temp Batt | 
 | WH26:humidity | Outside Humidity | 
+
+<span align="center" style="text-align:center">
+<div align="center" style="text-align:center">
+
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-nameoverride-3.png" alt="Name Overrides in Plugin UI" width="400"/>
+
+*Setting Name Overrides in Plugin UI*
+
+</div>
+</span>
 
 > :information\_source: If you need additional help with setting name overrides, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
