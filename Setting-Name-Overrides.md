@@ -26,7 +26,7 @@ To get the right data property, navigate to the [Supported Devices](https://gith
 For example, from the [Supported Devices](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors#supported-devices) table, the WH65 supports `Wind Direction` as shown in the `Service` column which would correlate to `windDirection` from the list above - which gives the full service identifier as `WH65:windDirection` to override the name of the wind direction property on the WH65 sensor array. 
 
 Some more examples of setting name overrides.
-| Sensor Id  |  Name Override |
+| Service Id  |  Name Override |
 | -------- | ------- |
 | WH51CH1:soilMoisture | Monstera Pot |
 | WH51CH2:soilMoisture | Vege Patch |
@@ -34,4 +34,4 @@ Some more examples of setting name overrides.
 | WH25:battery | Utility Room Temp Batt | 
 | WH26:humidity | Outside Humidity | 
 
-
+**If you need additional help with setting name overrides, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).**
