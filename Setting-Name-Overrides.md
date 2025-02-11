@@ -6,5 +6,22 @@ The service identifier is specified in the form `YYYY(CHZ):<data-property>`.
 `(CHZ)` is the optional channel id if the device uses a channel (e.g. CH1)  <br/>
 `<data-property>` is the name of the service that represents specific data (e.g. indoorTempeature)  <br/>
 
-The device id (`YYYY`) and channel id (`CHZ`) can be found from the Home App by looking for the "Serial Number" property of the service.  
+1. The device id (`YYYY`) and channel id (`CHZ`) can be found from the Home app (or third party apps) by looking for the "Serial Number" property of the service.  
+
+<span align="center" style="text-align:center">
+<div align="center" style="text-align:center">
+
+<img src="./docs/assets/app-config-nav.png" alt="WSView Plus App 'More' Options" width="200"/>   <img src="./docs/assets/app-config.png" alt="WSView Plus App Weather Services" width="200"/>
+
+*Finding the serial number for a service*
+
+</div>
+</span>
+
+2. The data property will always be one of the following strings:
+<br/><br/>`windDirection`<br>`windSpeed`<br/>`windGustSpeed`<br/>`windMaxDailySpeed`<br/>`rainRate`<br/>`rainEventTotal`<br/>`rainHourlyTotal`<br/>`rainDailyTotal`<br/>`rainWeeklyTotal`<br/>`rainMonthlyTotal`<br/>`rainYearlyTotal`<br/>`solarRadiation`<br/>`uvIndex`<br/>`temperature`<br/>`humidity`<br/>`indoorTemperature`<br/>`indoorhumidity`<br/>`soilMoisture`<br/>`leafWetness`<br/>`waterLeak`<br/>`airQualityPM25`<br/>`airQualityPM25Avg`<br/>`airQualityPM10`<br/>`airQualityPM10Avg`<br/>`carbonDioxide`<br/>`carbonDioxideAvg`<br/>`lightningEvents`<br/>`lightningDistance`<br/>`lightningTime`<br/>`battery` <br/><br/>
+
+To get the right data property, navigate to the [Supported Devices](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors#supported-devices) section of the README and look at the `Service` column once you find your device (from Step 1) in the table.  The `Service` column will show the services (data properties) available for a particular device, and then this can be cross-referenced with the data property list above. 
+
+For example, from the [Supported Devices](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors#supported-devices) table, the WH65 supports `Wind Direction` as shown in the `Service` column which would correlate to `windDirection` from the list above - which gives the full service identifier as `WH65:windDirection` to override the name of the wind direction property on the WH65 sensor array. 
 
