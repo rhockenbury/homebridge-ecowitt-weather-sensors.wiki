@@ -11,7 +11,7 @@ Step 1. The device id (`YYYY`) and channel id (`CHZ`) can be found from the Home
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
 
-<img src="./docs/assets/app-config-nav.png" alt="WSView Plus App 'More' Options" width="200"/>   <img src="./docs/assets/app-config.png" alt="WSView Plus App Weather Services" width="200"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-nameoverride-1.png" alt="Serial Number in Home App" width="200"/>   <img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-nameoverride-1.png" alt="Serial Number in Controller App" width="200"/>
 
 *Finding the serial number for a service*
 
