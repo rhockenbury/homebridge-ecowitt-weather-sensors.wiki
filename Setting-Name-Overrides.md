@@ -6,7 +6,7 @@ The service identifier is specified in the form `YYYY(CHZ):<data-property>`.
 `(CHZ)` is the optional channel id if the device uses a channel (e.g. CH1)  <br/>
 `<data-property>` is the name of the service that represents specific data (e.g. indoorTempeature)  <br/>
 
-1. The device id (`YYYY`) and channel id (`CHZ`) can be found from the Home app (or third party apps) by looking for the "Serial Number" property of the service.  
+Step 1. The device id (`YYYY`) and channel id (`CHZ`) can be found from the Home app (or third party apps) by looking for the "Serial Number" property of the service.  
 
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
@@ -18,7 +18,7 @@ The service identifier is specified in the form `YYYY(CHZ):<data-property>`.
 </div>
 </span>
 
-2. The data property will always be one of the following strings:
+Step 2. The data property will always be one of the following strings:
 <br/><br/>`windDirection`<br>`windSpeed`<br/>`windGustSpeed`<br/>`windMaxDailySpeed`<br/>`rainRate`<br/>`rainEventTotal`<br/>`rainHourlyTotal`<br/>`rainDailyTotal`<br/>`rainWeeklyTotal`<br/>`rainMonthlyTotal`<br/>`rainYearlyTotal`<br/>`solarRadiation`<br/>`uvIndex`<br/>`temperature`<br/>`humidity`<br/>`indoorTemperature`<br/>`indoorhumidity`<br/>`soilMoisture`<br/>`leafWetness`<br/>`waterLeak`<br/>`airQualityPM25`<br/>`airQualityPM25Avg`<br/>`airQualityPM10`<br/>`airQualityPM10Avg`<br/>`carbonDioxide`<br/>`carbonDioxideAvg`<br/>`lightningEvents`<br/>`lightningDistance`<br/>`lightningTime`<br/>`battery` <br/><br/>
 
 To get the right data property, navigate to the [Supported Devices](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors#supported-devices) section of the README and look at the `Service` column once you find your device (from Step 1) in the table.  The `Service` column will show the services (data properties) available for a particular device, and then this can be cross-referenced with the data property list above. 
@@ -34,4 +34,4 @@ Some more examples of setting name overrides.
 | WH25:battery | Utility Room Temp Batt | 
 | WH26:humidity | Outside Humidity | 
 
-**If you need additional help with setting name overrides, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).**
+> :information\_source: If you need additional help with setting name overrides, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
