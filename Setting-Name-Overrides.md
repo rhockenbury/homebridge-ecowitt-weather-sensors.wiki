@@ -36,6 +36,8 @@ Some more examples of setting name overrides.
 | WH25:battery | Utility Room Temp Batt | 
 | WH26:humidity | Outside Humidity | 
 
+The table above would translate to the following inside the Plugin UI:
+
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
 
