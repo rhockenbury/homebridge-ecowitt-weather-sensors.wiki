@@ -2,4 +2,6 @@
 
 ### [Setting Name Overrides](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/wiki/Setting-Name-Overrides)
 
+### [Setting Custom Hidden Properties](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/wiki/Setting-Custom-Hidden-Properties)
+
 ### [V2 Migration Guide](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/wiki/V2-Migration-Guide)
