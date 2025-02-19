@@ -41,7 +41,7 @@ In the Plugin UI, setting these service IDs in the "Hide Values" section would h
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
 
-<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-custom-hidden-1.png" alt="Custom Hidden in Plugin UI" width="400"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev/docs/assets/set-custom-hidden-1.png" alt="Custom Hidden in Plugin UI" width="400"/>
 
 *Setting Custom Hidden Properties in Plugin UI*
 
