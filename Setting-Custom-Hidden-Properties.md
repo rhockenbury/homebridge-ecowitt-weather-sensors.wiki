@@ -13,7 +13,7 @@ Step 1. The device id (`YYYY`) and channel id (`CHZ`) can be found from the Home
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
 
-<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-nameoverride-1.png" alt="Serial Number in Home App" width="200"/>   <img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-nameoverride-2.png" alt="Serial Number in Controller App" width="200"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-nameoverride-1.png" alt="Serial Number in Home App" width="200"/> <img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-nameoverride-2.png" alt="Serial Number in Controller App" width="200"/>
 
 *Finding the serial number for a service*
 
@@ -25,25 +25,25 @@ Step 2. The data property will always be one of the following strings:
 
 To get the right data property, navigate to the [Supported Devices](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors#supported-devices) section of the README and look at the `Service` column once you find your device (from Step 1) in the table.  The `Service` column will show the services (data properties) available for a particular device, and then this can be cross-referenced with the data property list above. 
 
-For example, from the [Supported Devices](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors#supported-devices) table, the WH65 supports `Wind Direction` as shown in the `Service` column which would correlate to `windDirection` from the list above - which gives the full service identifier as `WH65:windDirection` to override the name of the wind direction property on the WH65 sensor array. 
+For example, from the [Supported Devices](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors#supported-devices) table, the WH65 supports `Wind Direction` as shown in the `Service` column which would correlate to `windDirection` from the list above - which gives the full service identifier as `WH65:windDirection`.
 
-Some more examples of setting name overrides.
-| Service Id  |  Name Override |
-| -------- | ------- |
-| WH51CH1:soilMoisture | Monstera Pot |
-| WH51CH2:soilMoisture | Vege Patch |
-| BASE:indoorTemperature | Downstairs Temp | 
-| WH25:battery | Utility Room Temp Batt | 
-| WH26:humidity | Outside Humidity | 
+Some more examples of service IDs for custom hidden properties:
+| Service ID |
+| -------- |
+| WH51CH1:soilMoisture | 
+| WH51CH2:soilMoisture |
+| BASE:indoorTemperature |
+| WH25:battery | 
+| WH26:humidity |
 
-The table above would translate to the following inside the Plugin UI:
+In the Plugin UI, setting these service IDs in the "Hide Values" section would hide these data properties. 
 
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
 
-<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-nameoverride-3.png" alt="Name Overrides in Plugin UI" width="400"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/set-custom-hidden-1.png" alt="Custom Hidden in Plugin UI" width="400"/>
 
-*Setting Name Overrides in Plugin UI*
+*Setting Custom Hidden Properties in Plugin UI*
 
 </div>
 </span>
