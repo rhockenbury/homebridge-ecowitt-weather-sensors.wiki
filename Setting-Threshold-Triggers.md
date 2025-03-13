@@ -1,4 +1,4 @@
-> :information\_source: If you need additional help with setting name overrides, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
+> :information\_source: If you need additional help with setting threshold triggers, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
 
 ## Overview 
 
@@ -53,4 +53,4 @@ Another example for triggers is monitoring tank levels. 'Current Depth > 20cm' a
 
 
 
-> :information\_source: If you need additional help with setting name overrides, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
+> :information\_source: If you need additional help with setting threshold triggers, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
