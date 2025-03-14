@@ -44,11 +44,28 @@ When a Motion Sensor service is created, its triggering is defined by the Trigge
 
 Custom triggers can be configured in the `Threshold Triggers` section of the plugin UI. A custom trigger will create a new Motion Sensor service on the accessory that triggers only on the condition set by the user (more than or less than a specific value).
 
-In the example below, a trigger is set up for 'Wind >= 10' and 'Wind >= 18' which allows for running automations for light/moderate winds (eg. turn off outdoor fountain) and for high winds (eg. close balcony awning).
+In the example below, a trigger is set up for 'Wind Gust > 12mph' and 'Wind Gust > 22mph' which allows for running automations for light/moderate winds (eg. turn off outdoor fountain) and for high winds (eg. close balcony awning).
 
----- need screen shot
+<span align="center" style="text-align:center">
+<div align="center" style="text-align:center">
+
+<img src="wiki/example2-plugin-ui.png" alt="Plugin UI with configured threshold triggers" height="400"/>&nbsp;&nbsp;<img src="wiki/example2-app.png" alt="Threshold triggers shown in Controller App" height="400"/>
+
+*Threshold Triggers in Plugin UI and corresponding Threshold Sensors in Controller App*
+
+<br>
+
+<img src="wiki/example2-hb.png" alt="Homebridge UI with threshold services" height="200"/>
+
+*Services for Threshold Triggers in Homebridge UI*
+
+</div>
+</span>
+
 
 Another example for threshold triggers is monitoring tank levels. 'Tank level low' and 'Tank level high' could both be used to automate an alert to check the water level in a tank.
+
+
 
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
@@ -59,11 +76,12 @@ Another example for threshold triggers is monitoring tank levels. 'Tank level lo
 
 <br>
 
-<img src="wiki/example1-hb.png" alt="Homebridge UI with services for LDS01 device" height="200"/>
+<img src="wiki/example1-hb.png" alt="Homebridge UI with threshold services" height="200"/>
 
-*Services for LDS01 with Threshold Triggers in Homebridge UI*
+*Services for Threshold Triggers in Homebridge UI*
 
 </div>
 </span>
+
 
 > :information\_source: If you need additional help with setting threshold triggers, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
