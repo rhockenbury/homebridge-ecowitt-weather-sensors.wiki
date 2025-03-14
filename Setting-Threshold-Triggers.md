@@ -10,22 +10,22 @@ In addition, the plugin allows the user to configure when the Motion Sensor will
 
 The table below shows the the mapping between data property and the service type (how it's represented in HomeKit). The HomeKit-native service type is used whenever possible, and the Motion Sensor service is used for all other cases. The [Supported Devices](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors#supported-devices) section of the `README` shows the data properties available for each device.
 
-| Data Property | Service Type | Notes |
-| -------- | ------- | ------- |
-| `windDirection`<br>`windSpeed`<br/>`windGustSpeed`<br/>`windMaxDailySpeed` | Motion Sensor | |
-|`rainRate`<br/>`rainEventTotal`<br/>`rainHourlyTotal`<br/>`rainDailyTotal`<br/>`rainWeeklyTotal`<br/>`rainMonthlyTotal`<br/>`rainYearlyTotal` | Motion Sensor | |
-| `solarRadiation` | Light Sensor | Reported in W/m<sup>2</sup> in data report, converted to Lux using factor set in plugin Advanced settings |
-| `uvIndex` | Motion Sensor |  |
-| `temperature`<br/>`indoorTemperature` | Temperature Sensor | | 
-| `humidity`<br/>`indoorHumidity` | Humidity Sensor | | 
-| `soilMoisture` | Humidity Sensor | | 
-| `leafWetness` | Humidity Sensor | | 
-| `waterLeak` | Leak Sensor | | 
-| `airQualityPM25`<br/>`airQualityPM25Avg`<br/>`airQualityPM10`<br/>`airQualityPM10Avg` | Air Quality Sensor | | 
-| `carbonDioxide`<br/>`carbonDioxideAvg` | Carbon Dioxide Sensor | | 
-| `lightningEvents`<br/>`lightningDistance`<br/>`lightningTime` | Motion Sensor | |
-| `airGap`<br/>`currentDepth`<br/>`totalDepth` | Motion Sensor | | 
-| `battery` | Battery | | 
+| Data Property | Service Type |
+| -------- | ------- |
+| `windDirection`<br>`windSpeed`<br/>`windGustSpeed`<br/>`windMaxDailySpeed` | Motion Sensor |
+|`rainRate`<br/>`rainEventTotal`<br/>`rainHourlyTotal`<br/>`rainDailyTotal`<br/>`rainWeeklyTotal`<br/>`rainMonthlyTotal`<br/>`rainYearlyTotal` | Motion Sensor |
+| `solarRadiation` | Light Sensor |
+| `uvIndex` | Motion Sensor | 
+| `temperature`<br/>`indoorTemperature` | Temperature Sensor | 
+| `humidity`<br/>`indoorHumidity` | Humidity Sensor |
+| `soilMoisture` | Humidity Sensor | 
+| `leafWetness` | Humidity Sensor | 
+| `waterLeak` | Leak Sensor | 
+| `airQualityPM25`<br/>`airQualityPM25Avg`<br/>`airQualityPM10`<br/>`airQualityPM10Avg` | Air Quality Sensor | 
+| `carbonDioxide`<br/>`carbonDioxideAvg` | Carbon Dioxide Sensor |
+| `lightningEvents`<br/>`lightningDistance`<br/>`lightningTime` | Motion Sensor |
+| `airGap`<br/>`currentDepth`<br/>`totalDepth` | Motion Sensor |
+| `battery` | Battery |
 
 > :warning: **The plugin does not currently implement barometric (pressure) services and PM1.0/PM4.0 air quality services.**
 
