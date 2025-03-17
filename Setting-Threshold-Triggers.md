@@ -42,7 +42,7 @@ When a Motion Sensor service is created, its triggering is defined by the Trigge
 
 ## Custom Triggers
 
-Custom triggers can be configured in the `Threshold Triggers` section of the plugin UI. A custom trigger will create a new Motion Sensor service on the accessory that triggers only on the condition set by the user (more than or less than a specific value).
+Custom triggers can be configured in the `Threshold Triggers` section of the plugin UI. A custom trigger will create a new Motion Sensor service on the accessory that triggers only on the condition set by the user (more than or less than a specific value). Note that the default / base Motion Sensor with default triggering will still be created even if a custom trigger is created for the same data property.   
 
 In the example below, a trigger is set up for 'Wind Gust > 12mph' and 'Wind Gust > 22mph' which allows for running automations for light/moderate winds (eg. turn off outdoor fountain) and for high winds (eg. close balcony awning).
 
@@ -62,10 +62,7 @@ In the example below, a trigger is set up for 'Wind Gust > 12mph' and 'Wind Gust
 </div>
 </span>
 
-
 Another example for threshold triggers is monitoring tank levels. 'Tank level low' and 'Tank level high' could both be used to automate an alert to check the water level in a tank.
-
-
 
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
@@ -82,6 +79,5 @@ Another example for threshold triggers is monitoring tank levels. 'Tank level lo
 
 </div>
 </span>
-
 
 > :information\_source: If you need additional help with setting threshold triggers, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
