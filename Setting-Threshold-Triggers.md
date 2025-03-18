@@ -2,9 +2,9 @@
 
 ## Overview 
 
-There are properties from the data report that are not able to be represented using HomeKit-native service types.  They are instead represented through the Motion Sensor service type. Custom characteristics ("value") are created on the Motion Sensor service to represent the numeric value of the data property along with the user-defined units (selected through the plugin UI).
+Some properties from the data report are not able to be represented using [HomeKit-native service types](https://developers.homebridge.io/#/service/AccessCode) because there is no analogous counterpart in HomeKit (wind, rain, UV, etc). They are instead represented through the Motion Sensor service type. Custom characteristics (like "value") are created on the Motion Sensor service to represent the numeric value of the data property along with the user-defined units. This is a stopgap until HomeKit expands their supported service types.
 
-In addition, the plugin allows the user to configure when the Motion Sensor will trigger (Motion Detected) by selecting thresholds that are compared against the value of the data property.  These "threshold triggers" can then be used to drive automations based on the data property values - this is a stopgap until HomeKit expands their supported service types.
+In addition, the plugin allows the user to configure when the Motion Sensor will trigger (Motion Detected) by specifying thresholds that are compared against the value of the data property.  These "threshold triggers" can then be used to trigger automations based on the data property values.
 
 > :warning: **Please note that custom characteristics on HomeKit services are not visible on the HomeKit app. For full functionality, third-party apps such as [Eve](https://www.evehome.com/en-us/eve-app), [Controller for HomeKit](https://controllerforhomekit.com/) or [Home+](https://apps.apple.com/us/app/home-6/id995994352) are recommended as these apps do show custom characteristics.  For users only using the HomeKit app, the "threshold triggers" for the Motion Sensor services will work, but the additional information ("value") presented through custom characteristics is not accessible.**
 
@@ -55,7 +55,7 @@ In the example below, a trigger is set up for 'Wind Gust > 12mph' and 'Wind Gust
 
 <br>
 
-<img src="wiki/example2-hb.png" alt="Homebridge UI with threshold services" height="200"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/wiki/example2-hb.png" alt="Homebridge UI with threshold services" height="200"/>
 
 *Services for Threshold Triggers in Homebridge UI*
 
@@ -67,13 +67,13 @@ Another example for threshold triggers is monitoring tank levels. 'Tank level lo
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
 
-<img src="wiki/example1-plugin-ui.png" alt="Plugin UI with configured threshold triggers" height="400"/>&nbsp;&nbsp;<img src="wiki/example1-app.png" alt="Threshold triggers shown in Controller App" height="400"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/wiki/example1-plugin-ui.png" alt="Plugin UI with configured threshold triggers" height="400"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/wiki/example1-app.png" alt="Threshold triggers shown in Controller App" height="400"/>
 
 *Threshold Triggers in Plugin UI and corresponding Threshold Sensors in Controller App*
 
 <br>
 
-<img src="wiki/example1-hb.png" alt="Homebridge UI with threshold services" height="200"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/wiki/example1-hb.png" alt="Homebridge UI with threshold services" height="200"/>
 
 *Services for Threshold Triggers in Homebridge UI*
 
