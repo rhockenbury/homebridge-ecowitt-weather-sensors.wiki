@@ -49,7 +49,7 @@ In the example below, a trigger is set up for 'Wind Gust > 12mph' and 'Wind Gust
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
 
-<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev/docs/wiki/example2-plugin-ui.png" alt="Plugin UI with configured threshold triggers" height="400"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev/docs/wiki/example2-app.png" alt="Threshold triggers shown in Controller App" height="400"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/wiki/example2-plugin-ui.png" alt="Plugin UI with configured threshold triggers" height="400"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/wiki/example2-app.png" alt="Threshold triggers shown in Controller App" height="400"/>
 
 *Threshold Triggers in Plugin UI and corresponding Threshold Sensors in Controller App*
 
