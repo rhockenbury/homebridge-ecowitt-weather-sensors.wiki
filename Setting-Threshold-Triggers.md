@@ -2,7 +2,7 @@
 
 ## Overview 
 
-There are data properties that are not able to be represented using HomeKit-native service types.  They are instead represented through the Motion Sensor service type. Custom characteristics ("value") are created on the Motion Sensor service to represent the numeric value of the data property along with the user-defined units (selected through the plugin UI).
+There are properties from the data report that are not able to be represented using HomeKit-native service types.  They are instead represented through the Motion Sensor service type. Custom characteristics ("value") are created on the Motion Sensor service to represent the numeric value of the data property along with the user-defined units (selected through the plugin UI).
 
 In addition, the plugin allows the user to configure when the Motion Sensor will trigger (Motion Detected) by selecting thresholds that are compared against the value of the data property.  These "threshold triggers" can then be used to drive automations based on the data property values - this is a stopgap until HomeKit expands their supported service types.
 
@@ -49,7 +49,7 @@ In the example below, a trigger is set up for 'Wind Gust > 12mph' and 'Wind Gust
 <span align="center" style="text-align:center">
 <div align="center" style="text-align:center">
 
-<img src="wiki/example2-plugin-ui.png" alt="Plugin UI with configured threshold triggers" height="400"/>&nbsp;&nbsp;<img src="wiki/example2-app.png" alt="Threshold triggers shown in Controller App" height="400"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev/docs/wiki/example2-plugin-ui.png" alt="Plugin UI with configured threshold triggers" height="400"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev/docs/wiki/example2-app.png" alt="Threshold triggers shown in Controller App" height="400"/>
 
 *Threshold Triggers in Plugin UI and corresponding Threshold Sensors in Controller App*
 
