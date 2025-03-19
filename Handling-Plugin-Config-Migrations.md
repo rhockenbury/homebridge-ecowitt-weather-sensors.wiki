@@ -8,6 +8,7 @@ The plugin will occasionally require changes to the plugin config to support new
 
 <img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/wiki/config-updates/config-update-prompt.png" alt="Homebridge Logs Prompting for Config Update" width="800"/>
 
+*Homebridge Logs prompting for Config Update*
 
 ### Step 1: Copy the Updated Config
 
