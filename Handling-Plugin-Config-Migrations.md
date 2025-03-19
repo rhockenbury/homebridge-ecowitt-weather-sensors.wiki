@@ -14,7 +14,9 @@ The plugin will occasionally require changes to the plugin config to support new
 
 The updated config is printed to the Homebridge logs. Copy the updated config straight from the Homebridge logs (highlight -> right click -> copy). 
 
-=== GIF
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/wiki/config-updates/copy-plugin-config.gif" alt="Copying plugin config from Homebridge logs" width="800"/>
+
+*Copying plugin config from Homebridge logs*
 
 ### Step 2: Paste the Updated Config
 
