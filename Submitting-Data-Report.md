@@ -3,6 +3,8 @@ The data report is the weather sensor information that is sent from the Ecowitt 
 ### Step 1: Set Homebridge to Debug Mode
 The data report is logged to the Homebridge logs when Homebrige is set to Debug mode. To enable Debug mode on the Homebridge UI, navigate to "Settings" (upper right) -> "Startup Options" and then turn on the "Homebridge Debug Mode" setting.  After making this setting change, you will need to restart Homebridge.
 
+> ℹ️ As an alternative to enabling Homebridge Debug Mode, the plugin can be configured to log the data report every time a data report is received.  See the Advanced settings in the plugin UI for enabling this option.
+
 <img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/master/docs/assets/homebridge-debug-mode.png" alt="Homebridge Debug Mode Setting" width="1000"/>
 
 *Homebridge Debug Mode Setting*
