@@ -6,7 +6,7 @@ The plugin will occasionally require changes to the plugin config to support new
 
 > :warning: The plugin code will work fine with older versions of the plugin config (internally it auto-updates it before using the config), but the plugin UI may have unexpected behavior since the plugin UI will always expect the latest config version.
 
-<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/assets/wiki/config-updates/config-update-prompt.png" alt="Homebridge Logs Prompting for Config Update" width="800"/>
+<img src="https://raw.githubusercontent.com/rhockenbury/homebridge-ecowitt-weather-sensors/dev_lds/docs/wiki/config-updates/config-update-prompt.png" alt="Homebridge Logs Prompting for Config Update" width="800"/>
 
 
 ### Step 1: Copy the Updated Config
