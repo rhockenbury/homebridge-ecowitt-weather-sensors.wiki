@@ -11,15 +11,19 @@ The plugin will occasionally require changes to the plugin config to support new
 
 ### Step 1: Copy the Updated Config
 
-from Homebridge logs 
+The updated config is printed to the Homebridge logs. Copy the updated config straight from the Homebridge logs (highlight -> right click -> copy). 
 
+=== GIF
 
 ### Step 2: Paste the Updated Config
 
-into JSON Config Editor
+The JSON config editor is on the 'Plugins' tab on Homebridge.  Select the 'homebridge-ecowitt-weather-sensors' plugin and 'JSON Config' to open the editor.  Paste the updated config, and save.
 
+=== GIF 
 
+### Step 2: Restart
 
+You'll be prompted to restart Homebridge after saving.  The restart is necessary so the plugin can load the updated config.
 
 
 > :information\_source: If you need additional help with config updates, please file a [help request](https://github.com/rhockenbury/homebridge-ecowitt-weather-sensors/issues/new?template=support-request.md).
